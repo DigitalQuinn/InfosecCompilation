@@ -1148,6 +1148,7 @@ Search for data located on PDFs, Word documents, presentation slides, and more
 * [The Old Reader](https://theoldreader.com/home)
 * [versionista](https://versionista.com/)
 * [visualping](https://visualping.io)
+* [Snaplert](https://snaplert.com) - Website change monitoring with visual pixel diffs, AI-powered change summaries, element-level zone picker, and before/after screenshot alerts.
 * [WebSite Watcher](https://www.aignes.com/index.htm)
 * [Winds](https://winds.getstream.io/create-account)
 
