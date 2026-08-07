@@ -587,6 +587,7 @@ Gathering information that can be used to support targeting
 * [LeakCheck](https://leakcheck.io/) - Data breach search engine
 * [GhostProject.fr](https://ghostproject.fr/) - Smart search engine
 * [SecurityTrails](https://securitytrails.com/) - Extensive DNS data
+* [CC.LA](https://cc.la) - Free online toolkit for WHOIS, RDAP, DNS, IP WHOIS, SSL certificate lookup, name server history, and network diagnostics. No sign-up required.
 * [DorkSearch](https://dorksearch.com/) - Really fast Google dorking
 * [ExploitDB](https://www.exploit-db.com/) - Archive of various exploits
 * [PolySwarm](https://polyswarm.io/) - Scan files and URLs for threats
