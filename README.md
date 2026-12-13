@@ -833,7 +833,7 @@ Perform various OSINT on Russian social media site VKontakte
 * [Name Checkr](https://www.namecheckr.com/)
 * [Name Checkup](https://namecheckup.com)
 * [Name Chk](https://www.namechk.com/)
-* [User Search](https://usersearch.org/index.php)
+* [User Search](https://usersearch.com/)
 
 #### Breached Credentials
 * [breach-parse](https://github.com/hmaverickadams/breach-parse): Tool for parsing breached passwords
